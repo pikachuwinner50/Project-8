@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11131b">
+  <title>Galar Region Badges</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-region="galar">
+  <header class="site-header">
+    <span class="header-note">Galar Badges</span>
+  </header>
+  <main class="region-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">All regions</a><span aria-hidden="true">/</span><span id="region-game"></span></nav>
+    <section class="region-hero">
+      <div><p class="eyebrow">Badges in region:</p><h1 id="region-name"></h1><p class="region-description" id="region-description"></p></div>
+      <div class="region-progress"><div class="progress-label"><span>Progress: </span><strong><span id="earned-count">0</span> / <span id="total-count">0</span></strong></div><div class="progress-track"><div class="progress-fill" id="progress-fill" role="progressbar" aria-label="Badge progress" aria-valuemin="0" aria-valuenow="0" aria-valuemax="8"></div></div></div>
+    </section>
+    <section aria-labelledby="board-title">
+      <div class="board-toolbar"><h2 id="board-title">Badge collection <span id="board-count"></span></h2><form class="add-form" id="add-form"><label class="form-label" for="badge-name" hidden>Add a badge</label><input class="add-input" id="badge-name" type="text" maxlength="50" placeholder="Add a personal goal..." autocomplete="off" required><button class="button-primary" type="submit">+ Add badge</button></form></div>
+      <div class="badge-grid" id="badge-grid" aria-live="polite"></div>
+      <p class="save-message" id="save-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
