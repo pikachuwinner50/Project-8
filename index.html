@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11131b">
+  <title>Pokemon Region Badges</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body class="home-page">
+  <header class="site-header">
+    <span class="header-note">All Badges</span>
+  </header>
+
+  <main class="home-main">
+    <section class="hero">
+      <p class="hero-copy">Keep track of the gym Badges you have earned.</p>
+      <div class="hero-stats" aria-label="Overall progress">
+        <div><strong id="total-earned">0</strong><span>Badges that you have earned</span></div>
+        <span class="stat-divider" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="regions-section" aria-labelledby="regions-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Region:</p>
+          <h2 id="regions-title">Your regions</h2>
+        </div>
+        <span class="section-aside">All regions</span>
+      </div>
+      <div class="region-grid" id="region-grid"></div>
+    </section>
+
+    <form id="custom-region-form">
+  <label for="custom-region-name">Create a custom region</label>
+  <input
+    id="custom-region-name"
+    type="text"
+    maxlength="40"
+    placeholder="Enter a region name"
+    required
+  >
+  <button type="submit">Add region</button>
+  <p id="custom-region-error" role="status"></p>
+</form>
+  </main>
+
+  <footer class="site-footer">
+  </footer>
+</body>
+</html>
